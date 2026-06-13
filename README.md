@@ -21,7 +21,9 @@ A simple and responsive Dictionary App built with HTML, CSS, and JavaScript.
 
 ## Live Demo
 
-Add your GitHub Pages link here after deployment.
+
+🔗 [View Live Dictionary](https://karan-codex.github.io/simple-dictionary-app/)
+
 
 ## Screenshots
 
